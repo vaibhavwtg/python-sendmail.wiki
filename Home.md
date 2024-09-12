@@ -1,6 +1,3 @@
-Here's how you can structure the description, README, and other documentation for your GitHub repository:
-
----
 
 ### **GitHub Repository Description**
 
@@ -36,7 +33,7 @@ This repository contains a Python-based web API that leverages the Microsoft Gra
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/yourusername/email-sending-api.git
+   git clone https://github.com/vaibhavwtg/python-sendmail.git
    cd email-sending-api
    ```
 
